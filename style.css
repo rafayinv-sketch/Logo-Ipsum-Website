@@ -1,0 +1,295 @@
+body{
+  padding: 0px;
+  margin: 0px;
+}
+a{
+    color: black;
+    padding: 10px;
+    text-decoration: none;
+}
+.header{
+    display: flex;
+    gap: 300px;
+}
+.logo{
+    width: 200px;
+    margin-left: 20px;
+}
+.header-elements{
+    margin-top: 30px;
+    gap: 10px;
+    display: flex;
+}
+.txt{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 75px;
+    font-weight: 400;
+    font-style: oblique;
+    text-align: center;
+    margin: 0;
+    padding-top: 20px;
+}
+.para{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+    font-weight: 300;
+    font-style: oblique;
+    text-align: left; 
+    margin-left: 390px;
+}
+.black-box{
+  background-color: black;
+  display: flex;
+  align-items: center;
+}
+.pic1{
+    width: 1035px;
+    height: 702px;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    padding-top: 50px;
+    border-top-right-radius: 180px;
+    border-top-left-radius: 180px;
+}
+.pic2{
+    width: 353px;
+    height: 500px;
+    display: block;
+    border-radius: 20px;
+    margin-left: 245px;
+    margin-top: 30px;
+    object-fit:cover;
+}
+.flower-img{
+    width: 570px;
+    height: 629px;
+    display: block;
+    border-radius: 20px;
+    margin-left: 30px;
+    margin-top: 0px;
+    object-fit: cover;
+}
+.contact-us{
+  background-color: black;
+  width: 1100px;
+  height: 700px;
+  border-radius: 20px;
+  align-content: center;
+  margin: auto;
+  display: flex;
+  align-items: center;
+}
+.form-contact{
+  margin-left: 17px;
+  color: white;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;;
+}
+.main-div-1{
+    display: flex;
+    align-items: center;
+    background-color: #f0d4bc;
+}
+.first-sect{
+  background-image: linear-gradient(to bottom,white 50%,#f0d4bc 50%);
+}
+.video-2{
+  mask-image: linear-gradient(to bottom, rgba(0,0,0,1), rgba(0,0,0,0));
+}
+footer {
+  background: #111;
+  color: #f0d4bc;
+  padding: 30px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+footer h2 span {
+  color: #caa574;
+}
+footer a {
+  color: #f0d4bc;
+  text-decoration: none;
+  font-size: 14px;
+}
+.btn-head{
+  margin-top: 0px;
+  background: black;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  color: white;
+}
+button {
+  margin-top: 0px;
+  background: #f0d4bc;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  color: black;
+}
+.btn-submit{
+  margin-top: 23px;
+  background: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  color: black;
+  height: 45px;
+  font-size: medium;
+  width: 531px;
+}
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 12px;
+}
+input{
+  border-color: white;
+  background-color: black;
+  border-radius: 5px;
+  height: 45px;
+  width: 531px;
+  color: white;
+}
+select{
+  border-color: white;
+  background-color: black;
+  border-radius: 5px;
+  height: 45px;
+  width: 531px;
+  color: grey;
+}
+textarea{
+  border-color: white;
+  background-color: black;
+  border-radius: 5px;
+  height: 100px;
+  width: 531px;
+}
+.dropdown {
+    position: relative;
+    display: flex
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 180px;
+  border-radius: 8px;
+}
+.dropdown-content a {
+  color: black;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+  font-size: 14px;
+}
+.dropdown-content a:hover {
+  background-color: #f0d4bc;
+  border-radius: 5px;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.dropdown > a {
+  padding: 10px;
+  color: black;
+  text-decoration: none;
+}
+.testimonials {
+  text-align: center;
+  padding: 60px 20px;
+}
+.small-title {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #7a6a60;
+  margin-bottom: 10px;
+}
+.main-title {
+  font-size: 42px;
+  font-weight: 500;
+  margin: 0;
+}
+.subtitle {
+  max-width: 700px;
+  margin: 15px auto 40px;
+  font-size: 15px;
+  color: #6f5b50;
+}
+.testimonial-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.card {
+  background: #f9f7f6;
+  border-radius: 10px;
+  padding: 25px;
+  width: 260px;
+  text-align: left;
+  transition: 0.3s;
+}
+.card.active {
+  background: #f0d4bc; /* highlighted card */
+}
+.card p {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+}
+.client-info {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+.client-info img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 12px;
+  object-fit:cover:
+}
+.client-info h4 {
+  margin: 0;
+  font-size: 16px;
+}
+.client-info p {
+  margin: 0;
+  font-size: 13px;
+  color: #666;
+}
+.video-2{
+  width: 100vw;   
+  height: 100vh;  
+  object-fit: fill;
+}
+.section3{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.section3 h1{
+  font-size:50px;
+}
+.div-s4{
+  background-color: black;
+}
+.img-1{
+    width: 353px;
+    height: 500px;
+    display: block;
+    border-radius: 20px;
+    margin-left: 245px;
+    margin-top: 30px;
+    object-fit:cover;
+}
